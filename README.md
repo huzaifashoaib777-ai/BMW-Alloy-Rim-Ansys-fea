@@ -7,6 +7,9 @@ Finite Element Analysis (FEA) of a 3D BMW alloy wheel rim in **ANSYS Workbench 2
 
 ---
 
+**Engineering Portfolio:** [https://huzaifashoaib777.netlify.app/](https://huzaifashoaib777.netlify.app/)
+
+
 ## 1. Static Structural Analysis
 
 A fixed support was applied at the hub mounting region with an external load applied to evaluate structural deflection and stress distribution.
